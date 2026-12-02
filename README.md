@@ -1,5 +1,5 @@
 <h2 align="center">Nirak Choun</h2>
-<p align="center">Compilers · Computer Architecture · HW/SW Co-Design</p>
+<p align="center">Computer Architecture · Compilers · HW/SW Co-Design</p>
 
 <p align="center">
   <a href="https://portfolio-nirak.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111?style=flat-square&logo=astro&logoColor=white" /></a>
