@@ -22,6 +22,7 @@
 
 ![C](https://img.shields.io/badge/C-111?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-111?style=flat-square&logo=cplusplus&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-111?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-111?style=flat-square&logo=python&logoColor=white)
 ![CUDA](https://img.shields.io/badge/CUDA-111?style=flat-square&logo=nvidia&logoColor=white)
 ![LLVM](https://img.shields.io/badge/LLVM-111?style=flat-square&logo=llvm&logoColor=white)
